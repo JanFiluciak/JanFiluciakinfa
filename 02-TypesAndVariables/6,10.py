@@ -1,0 +1,6 @@
+movie = str(input("Enter your favourite movie: "))
+print("Number of characters is: " , len(movie))
+print(movie.upper())
+print(movie.lower())
+print(movie.count('e'))
+print(movie.find('lord'))
