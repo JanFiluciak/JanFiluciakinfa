@@ -1,0 +1,14 @@
+a = float(input("podaj pierwsza liczbe: "))
+b = float(input("podaj druga liczbe: "))
+suma = a + b
+roznica = a - b
+mnozenie = a * b
+dzielenie = a / b
+dzielenie_z_reszta = a % b
+potega = a**b
+print(f'{a} + {b} = {suma}')
+print(f'{a} - {b} = {roznica}')
+print(f'{a} * {b} = {mnozenie}')
+print(f'{a} / {b} = {dzielenie}')
+print(f'{a} % {b} = {dzielenie_z_reszta}')
+print(f'{a} do potegi {b} = {potega}')

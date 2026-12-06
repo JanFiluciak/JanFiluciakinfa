@@ -1,0 +1,5 @@
+price = float(input('Wprowadz cene produktu'))
+discount = float(input('Wprowadz znizke w procentach' + '%'))
+price_after_discount = round(price * (discount * 0.01),2)
+how_much = round(price - price_after_discount, 2)
+print(f' Price before discount: {price}\n Discount: {discount}\n Price after discount: {price_after_discount}\n Howu much u saved: {how_much}')
