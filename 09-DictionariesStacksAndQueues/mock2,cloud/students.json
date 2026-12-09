@@ -1,0 +1,124 @@
+{
+    "students": [
+        {
+            "name": "Anna",
+            "age": 21,
+            "course": "programming",
+            "absences": 6
+        },
+        {
+            "name": "Piotr",
+            "age": 24,
+            "course": "statistics",
+            "absences": 1
+        },
+        {
+            "name": "Kasia",
+            "age": 25,
+            "course": "statistics",
+            "absences": 5
+        },
+        {
+            "name": "Tomasz",
+            "age": 23,
+            "course": "statistics",
+            "absences": 8
+        },
+        {
+            "name": "Ewa",
+            "age": 20,
+            "course": "statistics",
+            "absences": 1
+        },
+        {
+            "name": "Marek",
+            "age": 22,
+            "course": "mathematics",
+            "absences": 1
+        },
+        {
+            "name": "Ola",
+            "age": 20,
+            "course": "statistics",
+            "absences": 8
+        },
+        {
+            "name": "Jan",
+            "age": 22,
+            "course": "statistics",
+            "absences": 1
+        },
+        {
+            "name": "Zofia",
+            "age": 20,
+            "course": "statistics",
+            "absences": 6
+        },
+        {
+            "name": "Adam",
+            "age": 19,
+            "course": "programming",
+            "absences": 0
+        },
+        {
+            "name": "Maja",
+            "age": 23,
+            "course": "programming",
+            "absences": 4
+        },
+        {
+            "name": "Kuba",
+            "age": 22,
+            "course": "programming",
+            "absences": 8
+        },
+        {
+            "name": "Lena",
+            "age": 19,
+            "course": "economics",
+            "absences": 8
+        },
+        {
+            "name": "Igor",
+            "age": 25,
+            "course": "programming",
+            "absences": 1
+        },
+        {
+            "name": "Nina",
+            "age": 23,
+            "course": "programming",
+            "absences": 5
+        },
+        {
+            "name": "Pawel",
+            "age": 19,
+            "course": "statistics",
+            "absences": 0
+        },
+        {
+            "name": "Ula",
+            "age": 23,
+            "course": "programming",
+            "absences": 7
+        },
+        {
+            "name": "Bartek",
+            "age": 24,
+            "course": "mathematics",
+            "absences": 5
+        },
+        {
+            "name": "Iga",
+            "age": 22,
+            "course": "mathematics",
+            "absences": 5
+        },
+        {
+            "name": "Filip",
+            "age": 21,
+            "course": "programming",
+            "absences": 2
+        }
+    ]
+}

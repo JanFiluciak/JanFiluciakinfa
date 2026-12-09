@@ -1,0 +1,7 @@
+The weekend was sunny and everyone went outside to enjoy the fresh air.
+Students prepared their exercises before the exam, because the teacher expected excellent results.
+Python is a friendly language: readable, elegant and extremely popular.
+Every programmer makes mistakes; the debugger helps to see where the error happened.
+Remember to save every file, test every function and never delete the main block.
+Seven green trees were planted near the entrance of the university library.
+Keep calm, read the task carefully, then write the code step by step.

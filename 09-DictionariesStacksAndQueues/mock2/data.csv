@@ -1,0 +1,11 @@
+id, firstname, lastname, department, salary 
+1,Anna, Kowalska, IT, 12500 
+2,Jan, Nowak, Finance, 8900 
+3,Piotr, Wisniewski, IT, 11640 
+4,Maria, Wojcik, HR ,7400 
+5,Katarzyna, Kowalczyk, Marketing, 9200 
+6,Tomasz, Kaminski, Sales, 10500 
+7,Agnieszka, Lewandowska, IT, 14200 
+8,Michal, Zielinski, Finance, 9150 
+9,Magdalena, Szymanska, Analytics, 11800 
+10,Pawel, Wozniak, Sales, 8300
