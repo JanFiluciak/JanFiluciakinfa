@@ -10,4 +10,4 @@ def f(palindrome):
     return False
 
 if __name__ == "__main__":
-    print(f('rucham ci stara'))
+    print(f('radar'))
