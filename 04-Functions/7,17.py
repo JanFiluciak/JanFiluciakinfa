@@ -2,12 +2,8 @@ def f(palindrome):
     reverse = ""
     for znak in palindrome:
         reverse = znak + reverse
-        if palindrome == reverse:
-            return True
-          
-
-
-    return False
-
-if __name__ == "__main__":
-    print(f('radar'))
+    if reverse == palindrome:
+        return True
+    else:
+        return False
+print(f('radark'))
